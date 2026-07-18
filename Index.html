@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante Mallorca | Cocina mediterránea</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page">
+    <header class="site-header">
+        <div class="site-header__container">
+            <a class="brand" href="#inicio" aria-label="Ir al inicio de Mallorca">
+                <span class="brand__name">Mallorca</span>
+                <span class="brand__tagline">Sabor mediterráneo en España</span>
+            </a>
+
+            <nav class="site-nav" aria-label="Navegación principal">
+                <ul class="site-nav__list">
+                    <li class="site-nav__item"><a class="site-nav__link" href="#inicio">Inicio</a></li>
+                    <li class="site-nav__item"><a class="site-nav__link" href="#menu">Menú</a></li>
+                    <li class="site-nav__item"><a class="site-nav__link" href="#nosotros">Sobre Nosotros</a></li>
+                    <li class="site-nav__item"><a class="site-nav__link" href="#ubicacion">Ubicación</a></li>
+                </ul>
+            </nav>
+
+            <a
+                class="header-cta"
+                href="https://wa.me/3126030082?text=Hola%20¿Cómo%20están?%20Quisiera%20reservar%20una%20mesa%20para%20[Número]%20personas%20Sería%20para%20el%20[Fecha]%20a%20las%20[Hora]%20a%20nombre%20de%20[Tu nombre].%20Me%20avisan%20si%20tienen%20espacio."
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Reservar mesa
+            </a>
+        </div>
+    </header>
+
+    <main class="page__main">
+        <section id="inicio" class="hero section">
+            <div class="hero__content">
+                <p class="hero__eyebrow">Mallorca · Cocina mediterránea</p>
+                <h1 class="hero__title">Sabores de Mallorca con esencia mediterránea</h1>
+                <p class="hero__text">
+                    Vive una experiencia gastronómica inspirada en la luz del Mediterráneo, los productos locales y la calidez de la isla.
+                </p>
+
+                <div class="hero__actions">
+                    <a class="button button--primary" href="#menu">Ver platos destacados</a>
+                    <a
+                        class="button button--secondary"
+                        href="https://wa.me/3126030082?text=Hola%20¿Cómo%20están?%20Quisiera%20reservar%20una%20mesa%20para%20[Número]%20personas%20Sería%20para%20el%20[Fecha]%20a%20las%20[Hora]%20a%20nombre%20de%20[Tu nombre].%20Me%20avisan%20si%20tienen%20espacio."
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Reservar ahora
+                    </a>
+                </div>
+            </div>
+
+            <aside class="hero__card" aria-label="Especial de la casa">
+                <p class="hero__card-label">Especial de la casa</p>
+                <h2 class="hero__card-title">Paella mallorquina</h2>
+                <p class="hero__card-text">
+                    Arroz meloso con mariscos frescos, azafrán y un toque cítrico que recuerda al mar de Mallorca.
+                </p>
+
+                <ul class="hero__highlights">
+                    <li class="hero__highlight">Producto local</li>
+                    <li class="hero__highlight">Recetas de la isla</li>
+                    <li class="hero__highlight">Ambiente elegante</li>
+                </ul>
+            </aside>
+        </section>
+
+        <section id="menu" class="featured-dishes section">
+            <div class="section-heading">
+                <p class="section-heading__eyebrow">Nuestra cocina</p>
+                <h2 class="section-heading__title">Platos destacados</h2>
+                <p class="section-heading__text">
+                    Una selección de recetas que combinan tradición mallorquina, frescura del mar y acabados sofisticados.
+                </p>
+            </div>
+
+            <div class="featured-dishes__grid">
+                <article class="dish-card">
+                    <figure class="dish-card__media">
+                        <img
+                            class="dish-card__image"
+                            src="./assets/paella-mallorquina.webp"
+                            alt="Imagen de la paella mallorquina"
+                            loading="lazy"
+                        >
+                    </figure>
+                    <span class="dish-card__number">01</span>
+                    <h3 class="dish-card__title">Paella mallorquina</h3>
+                    <p class="dish-card__text">Arroz en su punto con mariscos frescos, azafrán y el aroma del Mediterráneo.</p>
+                </article>
+
+                <article class="dish-card">
+                    <figure class="dish-card__media">
+                        <img
+                            class="dish-card__image"
+                            src="./assets/pan-mallorquino.jpg"
+                            alt="Imagen del pan con tomate y sobrasada"
+                            loading="lazy"
+                        >
+                    </figure>
+                    <span class="dish-card__number">02</span>
+                    <h3 class="dish-card__title">Pan con tomate y sobrasada</h3>
+                    <p class="dish-card__text">Pan rústico, aceite de oliva, tomate y sobrasada tradicional de Mallorca.</p>
+                </article>
+
+                <article class="dish-card">
+                    <figure class="dish-card__media">
+                        <img
+                            class="dish-card__image"
+                            src="./assets/ensaimada-mallorca.jpg"
+                            alt="Imagen de la ensaimada artesanal"
+                            loading="lazy"
+                        >
+                    </figure>
+                    <span class="dish-card__number">03</span>
+                    <h3 class="dish-card__title">Ensaimada artesanal</h3>
+                    <p class="dish-card__text">El dulce más icónico de la isla, ligero, delicado y perfecto para cerrar la cena.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="nosotros" class="about section">
+            <div class="about__content">
+                <div class="section-heading">
+                    <p class="section-heading__eyebrow">Nuestra esencia</p>
+                    <h2 class="section-heading__title">Sobre Nosotros</h2>
+                    <p class="section-heading__text">
+                        En Mallorca celebramos la cocina mediterránea con ingredientes frescos, recetas honestas y una atmósfera inspirada en la luz, el mar y la tranquilidad de la isla.
+                    </p>
+                </div>
+
+                <p class="about__text">
+                    Somos un restaurante pensado para que cada visita se sienta cálida, elegante y cercana. Queremos que la experiencia reúna sabor, tradición y el encanto natural de Mallorca en cada plato.
+                </p>
+            </div>
+
+            <figure class="about__media">
+                <img
+                    class="about__image"
+                    src="./assets/restaurant.jpeg"
+                    alt="Espacio para imagen del restaurante Mallorca"
+                    loading="lazy"
+                >
+            </figure>
+        </section>
+
+        <section id="ubicacion" class="location section">
+            <div class="section-heading">
+                <p class="section-heading__eyebrow">Cómo encontrarnos</p>
+                <h2 class="section-heading__title">Ubicación y Horarios</h2>
+                <p class="section-heading__text">
+                    Visítanos y disfruta de una experiencia mediterránea con atención en horarios cómodos para almuerzo y cena.
+                </p>
+            </div>
+
+            <div class="location__grid">
+                <article class="hours-card">
+                    <h3 class="hours-card__title">Horarios de atención</h3>
+                    <ul class="hours-card__list">
+                        <li class="hours-card__item"><span>Lunes a Jueves</span><span>12:00 - 22:00</span></li>
+                        <li class="hours-card__item"><span>Viernes y Sábado</span><span>12:00 - 23:30</span></li>
+                        <li class="hours-card__item"><span>Domingo</span><span>12:00 - 18:00</span></li>
+                    </ul>
+
+                    <address class="hours-card__address">
+                        Paseo Marítimo, Palma de Mallorca, España
+                    </address>
+                </article>
+
+                <article class="map-card" aria-label="Mapa de Google Maps">
+                    <iframe
+                        class="map-card__frame"
+                        title="Mapa de Google Maps de Palma de Mallorca"
+                        src="https://www.google.com/maps?q=Palma%20de%20Mallorca&output=embed"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                    ></iframe>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="site-footer__inner">
+            <a class="site-footer__brand" href="#inicio" aria-label="Volver al inicio de Mallorca">Mallorca</a>
+
+            <div class="site-footer__socials" aria-label="Redes sociales">
+                <a class="site-footer__social-link" href="https://www.instagram.com/fr4nc0__08/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a class="site-footer__social-link" href="https://facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a>
+                <a class="site-footer__social-link" href="https://tiktok.com" target="_blank" rel="noopener noreferrer">TikTok</a>
+            </div>
+
+            <p class="site-footer__text">Desarrollado por Andrés</p>
+        </div>
+    </footer>
+</body>
+</html>
