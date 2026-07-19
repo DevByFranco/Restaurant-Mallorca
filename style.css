@@ -71,6 +71,7 @@ img {
 .site-header__container {
 	width: min(1120px, calc(100% - 2rem));
 	margin: 0 auto;
+    position: relative;
 	min-height: 84px;
 	display: flex;
 	align-items: center;
@@ -80,12 +81,32 @@ img {
 
 .brand {
 	display: flex;
+	flex-direction: row;
+	align-items: center;
+	justify-content: center;
+	gap: 0.85rem;
+	min-width: 0;
+}
+
+.brand__logo {
+	width: 52px;
+	height: 52px;
+	object-fit: cover;
+	border-radius: 14px;
+	flex: 0 0 auto;
+	box-shadow: 0 10px 24px rgba(31, 41, 55, 0.08);
+}
+
+.brand__copy {
+	display: flex;
 	flex-direction: column;
+	justify-content: center;
 	gap: 0.15rem;
+	min-width: 0;
 }
 
 .brand__name {
-	font-size: 1.3rem;
+	font-size: 1.45rem;
 	font-weight: 800;
 	letter-spacing: 0.08em;
 	text-transform: uppercase;
@@ -93,7 +114,10 @@ img {
 }
 
 .brand__tagline {
-	font-size: 0.9rem;
+	font-size: 0.78rem;
+	font-weight: 700;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
 	color: var(--muted);
 }
 
@@ -105,6 +129,42 @@ img {
 	padding: 0;
 	margin: 0;
 }
+
+/* Asegurar que la navegación se alinee verticalmente con logo y botón */
+.site-nav {
+	display: flex;
+	align-items: center;
+}
+
+/* Estilos para el menú hamburguesa (checkbox + label) - oculto por defecto en escritorio */
+.nav-toggle {
+	position: absolute;
+	left: -9999px;
+}
+
+.nav-toggle__label {
+	display: none; /* se activa en pantallas pequeñas */
+}
+
+.hamburger {
+	display: inline-block;
+	width: 22px;
+	height: 2px;
+	background: var(--primary-strong);
+	position: relative;
+}
+.hamburger::before,
+.hamburger::after {
+	content: '';
+	display: block;
+	width: 22px;
+	height: 2px;
+	background: var(--primary-strong);
+	position: absolute;
+	left: 0;
+}
+.hamburger::before { top: -7px; }
+.hamburger::after { top: 7px; }
 
 .site-nav__link {
 	display: inline-flex;
@@ -200,6 +260,10 @@ img {
 	margin: 0;
 	color: var(--muted);
 	line-height: 1.7;
+}
+
+.hero__card-text {
+	color: rgba(255, 250, 244, 0.92);
 }
 
 .hero__actions {
@@ -474,10 +538,26 @@ img {
 }
 
 .site-footer__brand {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.75rem;
 	font-size: 1.1rem;
 	font-weight: 900;
 	letter-spacing: 0.12em;
 	text-transform: uppercase;
+}
+
+.site-footer__brand-logo {
+	width: 42px;
+	height: 42px;
+	object-fit: cover;
+	border-radius: 12px;
+	flex: 0 0 auto;
+	box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18);
+}
+
+.site-footer__brand-text {
+	line-height: 1;
 }
 
 .site-footer__socials {
@@ -508,6 +588,37 @@ img {
 	color: rgba(255, 255, 255, 0.86);
 	font-weight: 600;
 	text-align: right;
+}
+
+.whatsapp-float {
+	position: fixed;
+	right: 1.2rem;
+	bottom: 1.2rem;
+	width: 60px;
+	height: 60px;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	border-radius: 999px;
+	background: #25d366;
+	color: #ffffff;
+	box-shadow: 0 14px 30px rgba(37, 211, 102, 0.35);
+	z-index: 60;
+	transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.whatsapp-float__icon {
+	width: 31px;
+	height: 31px;
+	fill: currentColor;
+}
+
+.whatsapp-float:hover,
+.whatsapp-float:focus-visible {
+	transform: translateY(-3px) scale(1.04);
+	background: #1ebe5d;
+	box-shadow: 0 18px 34px rgba(37, 211, 102, 0.42);
+	outline: none;
 }
 
 /* ===== Responsive ===== */
@@ -568,6 +679,73 @@ img {
 		gap: 0.75rem;
 	}
 
+	.brand {
+		gap: 0.6rem;
+	}
+
+	.brand__logo {
+		width: 44px;
+		height: 44px;
+	}
+
+	.brand__name {
+		font-size: 1.1rem;
+	}
+
+	.brand__tagline {
+		font-size: 0.68rem;
+		letter-spacing: 0.08em;
+	}
+
+	/* Mostrar el icono hamburguesa y ocultar/mostrar el nav con el checkbox */
+	.nav-toggle__label {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		width: 44px;
+		height: 44px;
+		border-radius: 10px;
+		cursor: pointer; /* ← "esto es clickable" */
+		background: transparent;
+		border: 1px solid rgba(31,41,55,0.04);
+		margin-left: 0.25rem;
+	}
+
+	/* Posicionar el contenedor de navegación como panel desplegable */
+	/* Hacer el nav invisible por defecto */
+	.site-nav {
+		position: absolute;
+		top: calc(100% + 8px);
+		left: 1rem;
+		right: 1rem;
+		background: var(--surface);
+		border-radius: 12px;
+		box-shadow: var(--shadow);
+		max-height: 0;
+		overflow: hidden;
+		opacity: 0;
+		transition: max-height 0.28s ease, opacity 0.18s ease;
+		z-index: 30;
+	}
+
+	/* Layout vertical para los enlaces dentro del panel */
+	.site-nav__list {
+		flex-direction: column;
+		gap: 0.45rem;
+		padding: 0.75rem;
+	}
+
+	/* Cuando el checkbox esté activado, mostrar el panel */
+	.nav-toggle:checked + .nav-toggle__label + .site-nav {
+		max-height: 420px;
+		opacity: 1;
+	}
+
+	/* Aumentar el padding horizontal del contenido del hero en móvil para que respire */
+	.hero__content {
+		padding: 1rem 1rem;
+	}
+
 	.hero,
 	.reservation {
 		padding: 1.1rem;
@@ -610,6 +788,27 @@ img {
 
 	.site-footer__inner {
 		padding: 1.1rem;
+	}
+
+	.site-footer__brand {
+		gap: 0.6rem;
+	}
+
+	.site-footer__brand-logo {
+		width: 36px;
+		height: 36px;
+	}
+
+	.whatsapp-float {
+		width: 56px;
+		height: 56px;
+		right: 0.85rem;
+		bottom: 0.85rem;
+	}
+
+	.whatsapp-float__icon {
+		width: 29px;
+		height: 29px;
 	}
 }
 
